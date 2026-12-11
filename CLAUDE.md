@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A Hugo static site, intended as an architecture portfolio ("portfolio-archi"). It is currently a bare `hugo new project` scaffold: all directories (`content/`, `layouts/`, `assets/`, `data/`, `i18n/`, `static/`, `themes/`) are empty, no theme is installed, and `hugo.toml` still holds placeholder values (`baseURL = 'https://example.org/'`, `title = 'My New Hugo Project'`). Without layouts or a theme, `hugo` renders no HTML pages.
 
-Git repo on branch `main`, with no remote yet. No Node/npm tooling, Hugo Modules (`go.mod`) or CI config.
+Git repo on branch `main`, tracking `origin` = https://github.com/adperraud/portfolio-archi.git over HTTPS on purpose (credentials are handled by Git Credential Manager; no SSH key on this machine, so don't switch the remote to SSH). No Node/npm tooling, Hugo Modules (`go.mod`) or CI config.
 
 ## Commands
 
