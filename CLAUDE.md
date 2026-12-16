@@ -1,28 +1,41 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Ce fichier guide Claude Code (claude.ai/code) lorsqu'il travaille sur le code de ce dépôt.
 
-## Project
+## Projet
 
-A Hugo static site, intended as an architecture portfolio ("portfolio-archi"). Early stage: `content/`, `layouts/`, `assets/`, `data/`, `i18n/` and `static/` are still empty, and `hugo.toml` still holds placeholder values (`baseURL = 'https://example.org/'`, `title = 'My New Hugo Project'`).
+Un site statique Hugo, destiné à servir de portfolio d'architecture (« portfolio-archi »). Le projet démarre : `content/`, `layouts/`, `assets/`, `data/`, `i18n/` et `static/` sont encore vides, et `hugo.toml` contient encore des valeurs provisoires (`baseURL = 'https://example.org/'`, `title = 'My New Hugo Project'`).
 
-The theme is **Ananke** (`github.com/gohugo-ananke/ananke/v2`), imported as a **Hugo Module** via `[[module.imports]]` in `hugo.toml` and pinned in `go.mod`/`go.sum` (module path `github.com/adperraud/portfolio-archi`). It is not in `themes/` (that folder is empty); Hugo downloads it into its module cache. This requires Go on the PATH (Go 1.27 is installed). To customize the theme, copy the template from Ananke into the same path under project `layouts/` rather than editing the module cache.
+Le thème est **Ananke** (`github.com/gohugo-ananke/ananke/v2`), importé comme **module Hugo** via `[[module.imports]]` dans `hugo.toml` et figé dans `go.mod`/`go.sum` (chemin du module `github.com/adperraud/portfolio-archi`). Il n'est pas dans `themes/` (ce dossier est vide) : Hugo le télécharge dans son cache de modules. Go doit donc être dans le PATH (Go 1.27 est installé). Pour personnaliser le thème, copier le template d'Ananke au même chemin dans le dossier `layouts/` du projet plutôt que de modifier le cache de modules.
 
-Git repo on branch `main`, tracking `origin` = https://github.com/adperraud/portfolio-archi.git over HTTPS on purpose (credentials are handled by Git Credential Manager; no SSH key on this machine, so don't switch the remote to SSH). No Node/npm tooling or CI config.
+Dépôt Git sur la branche `main`, qui suit `origin` = https://github.com/adperraud/portfolio-archi.git volontairement en HTTPS (les identifiants sont gérés par Git Credential Manager ; pas de clé SSH sur cette machine, donc ne pas passer le remote en SSH). Pas d'outillage Node/npm ni de configuration CI.
 
-## Commands
+## Objectif
 
-Hugo v0.171.0 (extended) is installed locally.
+Un portfolio des projets d'architecture de la sœur d'Adrien. Le site doit montrer ses projets de façon rapide et condensée, puis permettre au visiteur d'ouvrir une page détaillée pour chacun.
 
-- `hugo server -D` starts the dev server with live reload at http://localhost:1313 and includes drafts.
-- `hugo` builds to `public/`. Add `--minify` for production and `--gc` to clean unused cache files in `resources/`.
-- `hugo new content <section>/<name>.md` creates content from `archetypes/default.md`, which uses TOML front matter (`+++`), starts with `draft = true`, and derives the title from the filename.
-- `hugo mod get -u` updates Ananke to its latest version; `hugo mod tidy` cleans `go.mod`/`go.sum`. Commit both files after either.
+Pages attendues :
 
-There are no tests or linters.
+- **Works** : une vue condensée de tous les projets (probablement une grille de vignettes avec titre). Le survol ou un premier clic sur un projet donne accès à sa page détail.
+- **Détail d'un projet** (une page par projet) : textes explicatifs et photos supplémentaires (images, plans).
+- **À propos** : le parcours de la sœur d'Adrien.
+- **Contact** : un formulaire de contact qui demande seulement les informations essentielles (nom, e-mail, message, et éventuellement téléphone ou type de projet).
+
+Garder le thème interchangeable : la sœur d'Adrien pourra fournir plus tard sa propre identité visuelle.
+
+## Commandes
+
+Hugo v0.171.0 (extended) est installé localement.
+
+- `hugo server -D` lance le serveur de développement avec rechargement automatique sur http://localhost:1313, brouillons inclus.
+- `hugo` génère le site dans `public/`. Ajouter `--minify` pour la production et `--gc` pour nettoyer les fichiers de cache inutilisés dans `resources/`.
+- `hugo new content <section>/<name>.md` crée un contenu à partir de `archetypes/default.md`, qui utilise un front matter TOML (`+++`), commence avec `draft = true` et déduit le titre du nom de fichier.
+- `hugo mod get -u` met Ananke à jour vers sa dernière version ; `hugo mod tidy` nettoie `go.mod`/`go.sum`. Commiter ces deux fichiers après l'une ou l'autre commande.
+
+Il n'y a ni tests ni linters.
 
 ## Conventions
 
-- Configuration is TOML (`hugo.toml`); keep front matter in TOML to match the archetype.
-- `public/` and `resources/` are generated output and should not be edited by hand.
-- Project-level `layouts/` override the theme's templates with the same path, so put site-specific templates there.
+- La configuration est en TOML (`hugo.toml`) ; garder le front matter en TOML pour rester cohérent avec l'archétype.
+- `public/` et `resources/` sont générés et ne doivent pas être modifiés à la main.
+- Les `layouts/` du projet remplacent les templates du thème qui ont le même chemin : y placer les templates propres au site.
