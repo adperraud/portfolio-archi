@@ -47,3 +47,5 @@ Le contexte produit est dans `PRODUCT.md` (public, usages, ce qui est confirmé 
 `maquette/` contient la maquette HTML/CSS de la page d'accueil (ouvrir `maquette/index.html`). Elle sert de base aux templates Hugo : y copier le balisage dans `layouts/` et les variables dans `assets/`, sans y coder de couleur ni de police en dur. Les photos de `maquette/photos/` sont des substituts de Wikimedia Commons (crédits dans le pied de page), à remplacer par les vraies photos.
 
 Les compétences de design Impeccable sont installées dans `.claude/skills/impeccable/` (commandes `/impeccable polish`, `critique`, `audit`, etc.). Pour les relancer ailleurs : `npx impeccable install`. `.claude/settings.local.json` est local et n'est pas commité.
+
+La compétence Hallmark est aussi installée dans `.claude/skills/hallmark/` (commande `/hallmark`, licence MIT). Ses vérifications visuelles (`sloplint --render`) demandent `puppeteer-core` et un Chromium, installés à part (hors dépôt).
