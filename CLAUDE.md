@@ -49,3 +49,22 @@ Le contexte produit est dans `PRODUCT.md` (public, usages, ce qui est confirmé 
 Les compétences de design Impeccable sont installées dans `.claude/skills/impeccable/` (commandes `/impeccable polish`, `critique`, `audit`, etc.). Pour les relancer ailleurs : `npx impeccable install`. `.claude/settings.local.json` est local et n'est pas commité.
 
 La compétence Hallmark est aussi installée dans `.claude/skills/hallmark/` (commande `/hallmark`, licence MIT). Ses vérifications visuelles (`sloplint --render`) demandent `puppeteer-core` et un Chromium, installés à part (hors dépôt).
+
+### Maquette de référence : l'artefact Claude
+
+La maquette la plus à jour n'est pas `maquette/` mais l'artefact de design https://claude.ai/artifact/E6WkHcAJ2azHr84GkHxztw (« Directions visuelles portfolio architecte »). `maquette/`, `tokens.css`, `DESIGN.md` et `PRODUCT.md` ont encore l'ancienne palette et la page d'accueil seule : les reporter depuis l'artefact avant de coder les templates Hugo. Une décision de l'artefact l'emporte sur ces fichiers.
+
+L'artefact contient, en vues ordinateur (1440 px) et mobile (390 px) : Accueil, Tous les projets, À propos, Contact, plus une planche « Design system » (couleurs, typographie, composants). Les trois directions de départ (A, B, C) sont conservées pour mémoire, la direction A « Galerie claire » est retenue.
+
+Décisions de design validées par Adrien :
+
+- **Identité** : Lara PERRAUD, architecte DE, HMONP, 27 ans, Atelier du Trait depuis 2023. Les textes de présentation sont à la première personne (« je »).
+- **Palette adoucie** (remplace le papier bleuté et l'encre quasi noire) : crème `oklch(96.5% 0.012 85)`, crème 2 `93.5% 0.015 85` (bandes), crème 3 `90% 0.018 85` (emplacements photo), crème clair `98.5% 0.008 85`, encre charbon `30% 0.012 60`, encre 2 `42% 0.014 65`, gris `50% 0.014 70`, filet `86% 0.014 80`. Orange d'accent `68% 0.172 50` et focus `52% 0.15 48` inchangés. Alterner les fonds de section (crème, crème 2, bande charbon).
+- **Typographie** : Hedvig Letters Serif (titres), Geist (texte), Cormorant Garamond 600 pour le nom dans l'en-tête (56 px ordinateur, 36 px mobile), avec « Architecte DE, HMONP, 27 ans » dessous.
+- **En-tête** identique sur toutes les pages. **Pied de page** identique sur toutes les pages et vues : nom, métier, adresse et e-mail (à confirmer), icônes Instagram et LinkedIn, liens Travaux, À propos, Contact, crédits photo.
+- **Accueil** : pas de bloc de phrase sous le hero ; bouton « Voir tous les projets » (contour, 44 px, flèche) sous le titre sur ordinateur, absent sur mobile. Au survol d'un projet (ordinateur) : cadre crème translucide presque de la taille de l'image avec « [Ville], [Pays] » en grand, le nom, le type, l'année de production et d'achèvement. Sur mobile : liste numérotée avec vignettes, tap pour sélectionner, bouton « Voir le projet ».
+- **Tous les projets** : photos en grand sur deux colonnes (une colonne sur mobile), sous-titre simple, zoom doux de 5 % sur 1,8 s au survol.
+- **À propos** : préface avec emplacement portrait, parcours (formation puis expériences), maîtres d'ouvrage sur bande sombre.
+- **Contact** : nom, prénom, e-mail, téléphone (facultatif), type de projet (liste), grand champ de message ; formulaire sur une bande crème 2. L'envoi réel n'est pas branché (à traiter côté Hugo, par exemple un service de formulaires).
+
+Ne jamais inventer de fait : lieux, années, écoles, anciens employeurs, clients, adresse, e-mail et téléphone restent en crochets « à confirmer » tant qu'Adrien ne les donne pas. Les photos de l'artefact sont des substituts Wikimedia Commons ; le projet de couvent n'a pas encore de photo.
