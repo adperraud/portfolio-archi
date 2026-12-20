@@ -55,3 +55,7 @@ Aucune identité visuelle n'existe pour l'instant. Ton demandé par Adrien : sim
 3. Le contenu s'édite sans toucher au code, et le thème se remplace sans réécrire les pages.
 4. Simple et clair : peu de sections, peu de mots par écran, une action par page.
 5. Le contact reste à un clic de chaque page.
+
+## Identité confirmée (2026-12-20)
+
+Elle s'appelle Lara PERRAUD, 27 ans, architecte DE, HMONP, à l'Atelier du Trait depuis 2023. Les textes de présentation sont à la première personne. Restent à fournir par Adrien : adresse, e-mail, téléphone d'affichage, réseaux, écoles et années, anciens employeurs, maîtres d'ouvrage, lieux et années des projets, vraies photos (dont le couvent).

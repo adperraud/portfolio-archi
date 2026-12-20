@@ -44,7 +44,7 @@ Il n'y a ni tests ni linters.
 
 Le contexte produit est dans `PRODUCT.md` (public, usages, ce qui est confirmé ou à confirmer) et les choix visuels dans `DESIGN.md` (palette, typographie, composants, règles). Lire les deux avant toute modification visuelle. Les valeurs source sont les variables CSS de `maquette/tokens.css`.
 
-`maquette/` contient la maquette HTML/CSS de la page d'accueil (ouvrir `maquette/index.html`). Elle sert de base aux templates Hugo : y copier le balisage dans `layouts/` et les variables dans `assets/`, sans y coder de couleur ni de police en dur. Les photos de `maquette/photos/` sont des substituts de Wikimedia Commons (crédits dans le pied de page), à remplacer par les vraies photos.
+`maquette/` contient la maquette HTML/CSS des quatre pages : `index.html`, `travaux.html`, `a-propos.html`, `contact.html`. Elle sert de base aux templates Hugo : y copier le balisage dans `layouts/` et les variables dans `assets/`, sans y coder de couleur ni de police en dur. Les photos de `maquette/photos/` sont des substituts de Wikimedia Commons (crédits dans le pied de page), à remplacer par les vraies photos.
 
 Les compétences de design Impeccable sont installées dans `.claude/skills/impeccable/` (commandes `/impeccable polish`, `critique`, `audit`, etc.). Pour les relancer ailleurs : `npx impeccable install`. `.claude/settings.local.json` est local et n'est pas commité.
 
@@ -52,7 +52,7 @@ La compétence Hallmark est aussi installée dans `.claude/skills/hallmark/` (co
 
 ### Maquette de référence : l'artefact Claude
 
-La maquette la plus à jour n'est pas `maquette/` mais l'artefact de design https://claude.ai/artifact/E6WkHcAJ2azHr84GkHxztw (« Directions visuelles portfolio architecte »). `maquette/`, `tokens.css`, `DESIGN.md` et `PRODUCT.md` ont encore l'ancienne palette et la page d'accueil seule : les reporter depuis l'artefact avant de coder les templates Hugo. Une décision de l'artefact l'emporte sur ces fichiers.
+La maquette la plus à jour n'est pas `maquette/` mais l'artefact de design https://claude.ai/artifact/E6WkHcAJ2azHr84GkHxztw (« Directions visuelles portfolio architecte »). `maquette/` (index, travaux, a-propos, contact en HTML responsive), `tokens.css`, `DESIGN.md` et `PRODUCT.md` ont été alignés sur l'artefact le 2026-12-20. En cas d'écart (par exemple la liste mobile des projets, absente de la maquette HTML), l'artefact l'emporte. Les templates Hugo ne sont pas commencés.
 
 L'artefact contient, en vues ordinateur (1440 px) et mobile (390 px) : Accueil, Tous les projets, À propos, Contact, plus une planche « Design system » (couleurs, typographie, composants). Les trois directions de départ (A, B, C) sont conservées pour mémoire, la direction A « Galerie claire » est retenue.
 

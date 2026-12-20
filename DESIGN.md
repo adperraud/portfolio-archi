@@ -2,13 +2,13 @@
 name: Portfolio d'architecte
 description: Une planche d'épreuve claire où les photographies de bâtiments passent avant tout le reste.
 colors:
-  paper: "oklch(97.2% 0.006 215)"
-  paper-2: "oklch(94% 0.009 215)"
-  paper-3: "oklch(90.5% 0.011 215)"
-  ink: "oklch(16% 0.032 250)"
-  ink-2: "oklch(34% 0.022 245)"
-  muted: "oklch(49% 0.018 240)"
-  rule: "oklch(84% 0.010 225)"
+  paper: "oklch(96.5% 0.012 85)"
+  paper-2: "oklch(93.5% 0.015 85)"
+  paper-3: "oklch(90% 0.018 85)"
+  ink: "oklch(30% 0.012 60)"
+  ink-2: "oklch(42% 0.014 65)"
+  muted: "oklch(50% 0.014 70)"
+  rule: "oklch(86% 0.014 80)"
   orange-construction: "oklch(68% 0.172 50)"
   focus-ring: "oklch(52% 0.15 48)"
 typography:
@@ -52,7 +52,7 @@ spacing:
   3xl: "96px"
 components:
   button-primary:
-    backgroundColor: "{colors.orange-construction}"
+    backgroundColor: "transparent"
     textColor: "{colors.ink}"
     rounded: "{rounded.card}"
     height: "48px"
@@ -79,41 +79,41 @@ Les valeurs source vivent dans `maquette/tokens.css` (variables CSS) et `maquett
 
 **Creative North Star: "La planche d'épreuve"**
 
-Le site se lit comme la planche d'épreuve d'un atelier : un papier blanc légèrement bleuté, une encre bleu-noir, des photographies en couleurs vraies, tenues entre des repères de coupe comme avant impression. Une seule couleur chaude, un orange de chantier, marque l'unique action principale. Le reste est de la typographie et des filets.
+Le site se lit comme la planche d'épreuve d'un atelier : un papier crème, une encre charbon chaude, des photographies en couleurs vraies, tenues entre des repères de coupe comme avant impression. Un seul orange de chantier sert d'accent rare (soulignement au survol, focus). Le reste est de la typographie et des filets.
 
 Le ton est calme et exact. Le texte est court et factuel ; les photographies portent le propos. Les repères de coupe et la trame de points rappellent le dessin d'architecte sans le singer : ils restent discrets et n'apparaissent que sur les photographies et en haut de page. Sont écartés : les effets de démonstration, les cartes ombrées, les dégradés, tout ce qui passerait avant le bâtiment.
 
 **Key Characteristics:**
-- Papier froid, jamais crème ; encre bleu-noir, jamais noir pur.
+- Papier crème chaud, jamais blanc pur ; encre charbon, jamais noir franc (adouci à la demande d'Adrien, 2026-12-20).
 - Une serif contemporaine pour les titres, une sans-serif neutre pour tout le reste.
 - Photographies grandes, de niveau, en couleurs vraies, sans filtre.
-- Un seul orange, réservé à l'action principale et au tracé de construction.
+- Un seul orange, rare : soulignement au survol et focus, jamais en aplat.
 - Presque aucun mot de décoration : étiquettes en casse normale, sans capitales espacées.
 
 ## Colors
 
-Une palette froide de papiers et d'encres, avec un seul accent chaud.
+Une palette chaude de crèmes et de charbons, avec un seul accent orange.
 
 ### Primary
-- **Orange de chantier** (oklch(68% 0.172 50)) : fond du bouton principal et soulignement des liens au survol. Jamais en aplat de section, jamais en texte.
+- **Orange de chantier** (oklch(68% 0.172 50)) : soulignement des liens au survol. Jamais en aplat, jamais en texte. Les boutons sont en contour d'encre (le bouton orange a été abandonné).
 
 ### Neutral
-- **Papier d'atelier** (oklch(97.2% 0.006 215)) : fond de page.
-- **Papier d'atelier, ton 2 et 3** (oklch(94% 0.009 215), oklch(90.5% 0.011 215)) : bandeaux de section et fond de chargement des photos.
-- **Encre bleu-nuit** (oklch(16% 0.032 250)) : titres, texte principal, bandeau de contact.
-- **Encre, ton 2** (oklch(34% 0.022 245)) : texte courant secondaire.
-- **Gris d'étiquette** (oklch(49% 0.018 240)) : légendes et métadonnées.
-- **Filet** (oklch(84% 0.010 225)) : séparateurs d'une ligne.
+- **Papier d'atelier** (oklch(96.5% 0.012 85)) : fond de page.
+- **Papier d'atelier, ton 2 et 3** (oklch(93.5% 0.015 85), oklch(90% 0.018 85)) : bandeaux de section et fond de chargement des photos.
+- **Encre charbon** (oklch(30% 0.012 60)) : titres, texte principal, bandeau de contact.
+- **Encre, ton 2** (oklch(42% 0.014 65)) : texte courant secondaire.
+- **Gris d'étiquette** (oklch(50% 0.014 70)) : légendes et métadonnées.
+- **Filet** (oklch(86% 0.014 80)) : séparateurs d'une ligne.
 - **Anneau de focus** (oklch(52% 0.15 48)) : contour de focus clavier, visible immédiatement.
 
 ### Named Rules
-**La règle de l'orange unique.** L'orange remplit le seul bouton principal d'une page et ne sert nulle part ailleurs en aplat.
+**La règle de l'orange unique.** L'orange reste un accent rare et ne remplit aucune surface.
 
-**La règle du papier froid.** Le fond reste bleuté (teinte 215). Un papier chaud ou crème sort du système.
+**La règle du papier crème.** Le fond reste crème (teinte 85) ; on alterne crème, crème 2 et bande charbon d'une section à l'autre. Un blanc pur ou un fond bleuté sort du système.
 
 ## Typography
 
-**Display et titres :** Hedvig Letters Serif (secours : Georgia, serif), un seul poids (400), interlettrage légèrement resserré. **Texte et étiquettes :** Geist (secours : system-ui), 400 et 500.
+**Display et titres :** Hedvig Letters Serif (secours : Georgia, serif), un seul poids (400), interlettrage légèrement resserré. **Nom dans l'en-tête :** Cormorant Garamond 600 (3,5rem ordinateur, 2,25rem mobile) avec « Architecte DE, HMONP, 27 ans » dessous. **Texte et étiquettes :** Geist (secours : system-ui), 400 et 500.
 
 ### Hierarchy
 - **Display** (400, 3,75rem, interligne 1,02, -0,022em) : le titre de page.
@@ -169,3 +169,14 @@ Bandeau d'encre pleine largeur, titre en papier, adresse en emplacement à rempl
 - **Don't** utiliser de dégradés, de verre flou, d'ombres sur les cartes, ni de cartes dans des cartes.
 - **Don't** faire zoomer ou tourner une photo au survol.
 - **Don't** présenter les photographies de l'agence ou de la bibliothèque comme des projets de l'architecte.
+
+## Pages et comportements (2026-12-20)
+
+Pages maquettées dans `maquette/` : `index.html`, `travaux.html`, `a-propos.html`, `contact.html` (responsives). Référence visuelle complète, vues ordinateur et mobile : l'artefact de design cité dans `CLAUDE.md`.
+
+- **En-tête** identique partout : nom Lara PERRAUD (Cormorant Garamond), métier et âge dessous, menu Travaux, À propos, Contact.
+- **Pied de page** identique partout : nom, métier, adresse et e-mail à confirmer, icônes Instagram et LinkedIn, liens, crédits photo.
+- **Projets** : photo seule au repos ; au survol, cadre crème translucide presque de la taille de l'image avec « [Ville], [Pays] » en grand, le nom, le type, l'année de production et d'achèvement. Sur écran tactile (sans survol), les informations passent sous la photo. Écart connu avec l'artefact : sur mobile, l'artefact montre une liste numérotée avec vignettes et ligne active, la maquette HTML empile des cartes.
+- **Page Travaux** : photos en grand sur deux colonnes (une sur mobile), sous-titre simple, zoom de 5 % sur 1,8 s au survol.
+- **À propos** : préface à la première personne avec portrait, parcours (formation, expériences) sur crème 2, maîtres d'ouvrage sur bande charbon.
+- **Contact** : nom, prénom, e-mail, téléphone facultatif, type de projet, message (grand champ), sur une bande crème 2. Envoi à brancher côté Hugo.

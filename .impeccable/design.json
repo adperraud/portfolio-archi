@@ -4,8 +4,8 @@
   "title": "Design System: Portfolio d'architecte",
   "extensions": {
     "colorMeta": {
-      "paper": { "role": "neutral", "displayName": "Papier d'atelier", "canonical": "oklch(97.2% 0.006 215)" },
-      "ink": { "role": "neutral", "displayName": "Encre bleu-nuit", "canonical": "oklch(16% 0.032 250)" },
+      "paper": { "role": "neutral", "displayName": "Papier d'atelier", "canonical": "oklch(96.5% 0.012 85)" },
+      "ink": { "role": "neutral", "displayName": "Encre bleu-nuit", "canonical": "oklch(30% 0.012 60)" },
       "orange-construction": { "role": "primary", "displayName": "Orange de chantier", "canonical": "oklch(68% 0.172 50)" }
     },
     "typographyMeta": {
@@ -27,7 +27,7 @@
       "refersTo": "button-primary",
       "description": "L'unique action principale d'une page.",
       "html": "<a class=\"ds-btn-primary\" href=\"#\">Voir les travaux</a>",
-      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid oklch(16% 0.032 250);border-radius:3px;background:oklch(68% 0.172 50);color:oklch(16% 0.032 250);font:500 1rem/1 Geist,system-ui,sans-serif;text-decoration:none}.ds-btn-primary:hover{background:oklch(64% 0.16 50)}.ds-btn-primary:focus-visible{outline:2px solid oklch(52% 0.15 48);outline-offset:2px}.ds-btn-primary:active{transform:translateY(1px)}"
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid oklch(30% 0.012 60);border-radius:3px;background:oklch(68% 0.172 50);color:oklch(30% 0.012 60);font:500 1rem/1 Geist,system-ui,sans-serif;text-decoration:none}.ds-btn-primary:hover{background:oklch(64% 0.16 50)}.ds-btn-primary:focus-visible{outline:2px solid oklch(52% 0.15 48);outline-offset:2px}.ds-btn-primary:active{transform:translateY(1px)}"
     },
     {
       "name": "Bouton calme",
@@ -35,7 +35,7 @@
       "refersTo": "button-quiet",
       "description": "Action secondaire, contour d'encre.",
       "html": "<a class=\"ds-btn-quiet\" href=\"#\">Écrire un message</a>",
-      "css": ".ds-btn-quiet{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid oklch(16% 0.032 250);border-radius:3px;background:transparent;color:oklch(16% 0.032 250);font:500 1rem/1 Geist,system-ui,sans-serif;text-decoration:none}.ds-btn-quiet:hover{background:oklch(94% 0.009 215)}.ds-btn-quiet:focus-visible{outline:2px solid oklch(52% 0.15 48);outline-offset:2px}"
+      "css": ".ds-btn-quiet{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid oklch(30% 0.012 60);border-radius:3px;background:transparent;color:oklch(30% 0.012 60);font:500 1rem/1 Geist,system-ui,sans-serif;text-decoration:none}.ds-btn-quiet:hover{background:oklch(93.5% 0.015 85)}.ds-btn-quiet:focus-visible{outline:2px solid oklch(52% 0.15 48);outline-offset:2px}"
     }
   ],
   "narrative": {
