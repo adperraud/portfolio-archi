@@ -49,7 +49,7 @@
 /* nav: edge-aligned, a wordmark and three links */
 .nav { padding-block: var(--space-lg); }
 .nav__row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 48px; }
-.wordmark { font-family: var(--font-display); font-size: var(--text-xl); letter-spacing: var(--tracking-display); text-decoration: none; white-space: nowrap; }
+.wordmark { color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-xl); letter-spacing: var(--tracking-display); text-decoration: none; white-space: nowrap; }
 .nav__links { display: flex; gap: var(--space-xl); list-style: none; margin: 0; padding: 0; font-size: var(--text-md); font-weight: 500; }
 .nav__links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; white-space: nowrap; text-decoration-color: var(--color-accent); text-underline-offset: 0.3em; }
 .nav__links a:hover { text-decoration-line: underline; }
@@ -128,3 +128,9 @@
 /* crop marks sit outside the frame, so a marked photograph does not clip them */
 .photo.crop { overflow: visible; }
 .photo.crop > img { border-radius: var(--radius-card); }
+
+/* skip link, visible only on keyboard focus */
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-sm) var(--space-md); background: var(--color-ink); color: var(--color-paper); border-radius: var(--radius-card); }
+.skip:focus-visible { top: var(--space-md); outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

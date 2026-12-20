@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T21:30:00Z",
+  "title": "Design System: Portfolio d'architecte",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Papier d'atelier", "canonical": "oklch(97.2% 0.006 215)" },
+      "ink": { "role": "neutral", "displayName": "Encre bleu-nuit", "canonical": "oklch(16% 0.032 250)" },
+      "orange-construction": { "role": "primary", "displayName": "Orange de chantier", "canonical": "oklch(68% 0.172 50)" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Titre de page." },
+      "body": { "displayName": "Texte", "purpose": "Texte courant, étiquettes et navigation." }
+    },
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Changements d'état des boutons et des liens, 120 à 220ms." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "60rem" },
+      { "name": "phone", "value": "40rem" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "L'unique action principale d'une page.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Voir les travaux</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid oklch(16% 0.032 250);border-radius:3px;background:oklch(68% 0.172 50);color:oklch(16% 0.032 250);font:500 1rem/1 Geist,system-ui,sans-serif;text-decoration:none}.ds-btn-primary:hover{background:oklch(64% 0.16 50)}.ds-btn-primary:focus-visible{outline:2px solid oklch(52% 0.15 48);outline-offset:2px}.ds-btn-primary:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Bouton calme",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Action secondaire, contour d'encre.",
+      "html": "<a class=\"ds-btn-quiet\" href=\"#\">Écrire un message</a>",
+      "css": ".ds-btn-quiet{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid oklch(16% 0.032 250);border-radius:3px;background:transparent;color:oklch(16% 0.032 250);font:500 1rem/1 Geist,system-ui,sans-serif;text-decoration:none}.ds-btn-quiet:hover{background:oklch(94% 0.009 215)}.ds-btn-quiet:focus-visible{outline:2px solid oklch(52% 0.15 48);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La planche d'épreuve",
+    "overview": "Le site se lit comme la planche d'épreuve d'un atelier : un papier blanc légèrement bleuté, une encre bleu-noir, des photographies en couleurs vraies, tenues entre des repères de coupe comme avant impression.",
+    "keyCharacteristics": [
+      "Papier froid, jamais crème ; encre bleu-noir, jamais noir pur.",
+      "Une serif contemporaine pour les titres, une sans-serif neutre pour tout le reste.",
+      "Photographies grandes, de niveau, en couleurs vraies, sans filtre.",
+      "Un seul orange, réservé à l'action principale et au tracé de construction."
+    ],
+    "rules": [
+      { "name": "La règle de l'orange unique", "body": "L'orange remplit le seul bouton principal d'une page et ne sert nulle part ailleurs en aplat.", "section": "colors" },
+      { "name": "La règle du papier froid", "body": "Le fond reste bleuté (teinte 215). Un papier chaud ou crème sort du système.", "section": "colors" },
+      { "name": "La règle des étiquettes ordinaires", "body": "Aucune capitale espacée, aucun petit capitale : les étiquettes sont dans la police de texte, une taille en dessous, en casse normale.", "section": "typography" }
+    ],
+    "dos": ["Do garder les valeurs dans maquette/tokens.css.", "Do mettre les photographies d'abord."],
+    "donts": ["Don't employer de capitales espacées ni de surtitres.", "Don't utiliser de dégradés ni d'ombres sur les cartes."]
+  }
+}
